@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+.idea/
+
+script.txt
+correction_report.jsonl
+script_fixed.txt
